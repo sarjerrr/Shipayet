@@ -1,0 +1,6 @@
+{
+  "name": "Shipayet - Environmental Journalist Portfolio",
+  "description": "Professional environmental journalist & researcher portfolio website with research publications, investigative reporting blog, multimedia showcase, and interactive admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
